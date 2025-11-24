@@ -1,0 +1,121 @@
+:root {
+    --primary-color: 111, 78, 55;
+    --secondary-color: 192, 160, 128;
+    --background-color: 0, 0, 0;
+    --text-color: 51, 51, 51;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    scrollbar-width: none;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: rgb(var(--background-color));
+    color: rgb(var(--text-color));
+    line-height: 1.6;
+    margin-top: 8.3rem;
+}
+
+.navbar {
+    background-color: rgba(var(--primary-color), 0.8);
+    color: #fff;
+    border-bottom: 1px solid rgb(var(--primary-color));
+    padding: 1.4rem 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+}
+
+.navbar .navbar-extra{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar .navbar-extra a{
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+#home-icon {
+    color: #fff;
+    cursor: pointer;
+}
+
+.navbar .logo {
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff;
+    font-style: italic;
+    margin-left: 0%;
+}
+
+.hotpromoslider {
+   display: flex;
+    gap: 20px;
+    width: 100%;
+    text-align: center;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.hotpromoslider .card-slider {
+    scroll-snap-align: center;
+    padding: 0;
+    flex-shrink: 0;
+    width: 200vh;
+    height: 20rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.hotpromoslider .card-slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-section {
+    padding: 2rem 7%;
+}
+
+.menu-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: rgb(var(--primary-color));
+}
+
+.menu-section .menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+.menu-section .menu-item {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-section .menu-item img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
