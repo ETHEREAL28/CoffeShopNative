@@ -1,64 +1,155 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee Shop</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Coffee Shop – Nikmati kopi berkualitas dengan suasana nyaman" />
+  <title>Coffee Shop</title>
 
-    <script src="https://unpkg.com/feather-icons"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-    <link rel="stylesheet" href="CSS/beranda-style.css">
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons" defer></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/beranda-style.css" />
 </head>
 <body>
-    <nav class="navbar">
-        <div class="logo">
-            <h2>Coffee Shop</h2>
-        </div>
-        <div class="nav-links">
-            <a href="#home">Beranda</a>
-            <a href="menu.html">Menu</a>
-            <a href="#about" id="about-link">Tentang Kami</a>
-            <a href="#contact">Kontak</a>
-        </div>
 
-        <div class="navbar-extra">
-            <a href="#" id="search-icon">
-                <i data-feather="search"></i>
-            </a>
-            <a href="#" id="cart-icon">
-                <i data-feather="shopping-cart"></i>
-            </a>
-            <a href="#" id="menu-icon">
-                <i data-feather="menu"></i>
-            </a>
+  <!-- Navbar -->
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="logo">
+      <h1>Coffee Shop</h1>
+    </div>
+
+    <div class="nav-links" id="nav-links">
+      <a href="#home">Beranda</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#gallery">Galeri</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="navbar-extra">
+      <button id="search-icon" aria-label="Cari"><i data-feather="search"></i></button>
+      <button id="cart-icon" aria-label="Keranjang"><i data-feather="shopping-cart"></i></button>
+      <button id="menu-icon" aria-label="Menu"><i data-feather="menu"></i></button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <main class="hero-content">
+      <h2>Ngopi Bang</h2>
+      <p>Awali harimu dengan secangkir kopi terbaik.</p>
+      <a href="#menu" class="btn">Lihat Menu</a>
+    </main>
+  </section>
+
+  <!-- Menu Preview -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2>Menu Favorit</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img src="img/menu.jpg" alt="Espresso" />
+          <h3>Espresso</h3>
+          <p>Kopi murni dengan rasa kuat dan aroma khas.</p>
+          <span class="price">Rp18.000</span>
         </div>
-    </nav>
-
-    <section class="hero" id="home">
-        <main class="hero-content">
-            <h1>Ngopi Bang</h1>
-            <p>Awali harimu dengan secangkir kopi.</p>
-            <a href="menu.html" class="btn">Pesan Ahhh</a>
-        </main>
-    </section>
-
-    <section class="about" id="about">
-        <h2>Tentang Kami</h2>
-        <div class="row">
-            <div class="about-content">
-                <p>Kami adalah kedai kopi yang berdedikasi untuk menyajikan kopi berkualitas tinggi dengan suasana yang nyaman. Misi kami adalah memberikan pengalaman ngopi terbaik bagi setiap pelanggan.</p>
-                <a href="#" class="btn">Pelajari Lebih Lanjut</a>
-            </div>
+        <div class="menu-card">
+          <img src="img/menu.jpg" alt="Latte" />
+          <h3>Caffe Latte</h3>
+          <p>Perpaduan espresso dan susu creamy.</p>
+          <span class="price">Rp22.000</span>
         </div>
-    </section>
+        <div class="menu-card">
+          <img src="img/menu.jpg" alt="Cappuccino" />
+          <h3>Cappuccino</h3>
+          <p>Seimbang antara kopi, susu, dan foam.</p>
+          <span class="price">Rp25.000</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        feather.replace()
-    </script>
-    <script src="CSS/JS/script.js"></script>
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2>Tentang Kami</h2>
+      <p>
+        Kami adalah kedai kopi yang berdedikasi menyajikan biji kopi pilihan dari
+        petani lokal Indonesia. Fokus kami bukan hanya rasa, tetapi juga suasana
+        nyaman untuk bekerja, nongkrong, dan berbagi cerita.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2>Galeri Kedai</h2>
+      <div class="gallery-grid">
+        <img src="img/daan-evers-tKN1WXrzQ3s-unsplash.jpg" alt="Suasana Kedai" />
+        <img src="img/brooke-cagle-9fHMo1-5Io8-unsplash.jpg" alt="Barista" />
+        <img src="img/sincerely-media-VNsdEl1gORk-unsplash.jpg" alt="Coffee Bar" />
+        <img src="img/ruben-ramirez-xhKG01FN2uk-unsplash.jpg" alt="Interior" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="testimonial">
+    <div class="container">
+      <h2>Apa Kata Mereka</h2>
+      <div class="testimonial-card">
+        <p>
+          Tempatnya nyaman, kopinya enak, cocok buat kerja atau nongkrong.
+        </p>
+        <h4>– Pelanggan Setia</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Kontak Kami</h2>
+      <div class="contact-info">
+        <p><i data-feather="map-pin"></i> Yogyakarta, Indonesia</p>
+        <p><i data-feather="phone"></i> 0812345678</p>
+        <p><i data-feather="mail"></i> coffeshop@email.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Coffee Shop. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop"><i data-feather="arrow-up"></i></button>
+
+  <!-- JS -->
+  <script src="js/script.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      feather.replace();
+
+      const backToTop = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        backToTop.classList.toggle('show', window.scrollY > 300);
+      });
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+
 </body>
 </html>

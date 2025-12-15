@@ -1,14 +1,21 @@
-//Toggle navigation menu
-const navbarLinks = document.querySelector('.nav-links');
+// ===============================
+// NAVBAR MOBILE TOGGLE
+// ===============================
+const menuIcon = document.querySelector('#menu-icon');
+const navLinks = document.querySelector('.nav-links');
 
-document.querySelector('#menu-icon').addEventListener('click', () => {
-    navbarLinks.classList.toggle('active');
+// Toggle menu
+menuIcon.addEventListener('click', (e) => {
+    e.stopPropagation(); // ⬅️ penting
+    navLinks.classList.toggle('active');
 });
 
-//Close navigation menu
-const menuicon = document.querySelector('#menu-icon');
-document.addEventListener('click', function(event) {
-    if (!menuicon.contains(event.target) && !navbarLinks.contains(event.target)) {
-        navbarLinks.classList.remove('active');
+// Close menu when click outside
+document.addEventListener('click', (e) => {
+    if (
+        !menuIcon.contains(e.target) &&
+        !navLinks.contains(e.target)
+    ) {
+        navLinks.classList.remove('active');
     }
 });
